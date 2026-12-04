@@ -12,74 +12,72 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Melira =====
-[1]Melira      |22:28:49 | 02-12-2026| login OK @melirakinasa | score=3850 rank=2041
-[1]Melira      |22:28:49 | 02-12-2026| serverTime=2026-12-02T22:28:49.000Z local=2026-12-02T22:28:49.997Z
+[1]Melira      |01:48:33 | 04-12-2026| login OK @melirakinasa | score=3960 rank=1623
+[1]Melira      |01:48:33 | 04-12-2026| serverTime=2026-12-04T01:48:33.000Z local=2026-12-04T01:48:33.245Z
 --> [1]Melira menjalankan: Claim Daily
-[1]Melira      |22:28:51 | 02-12-2026| daily: OK +10 poin score=3860
---> [1]Melira menjalankan: Auto All Tasks (10 pending)
-[1]Melira      |22:28:52 | 02-12-2026| [1/10] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/melirakinasa/status/2128254491574962556
-[1]Melira      |22:28:52 | 02-12-2026| delay 10s...
-[1]Melira      |22:29:04 | 02-12-2026| [2/10] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/melirakinasa/status/2128254820155268615
-[1]Melira      |22:29:04 | 02-12-2026| delay 10s...
-[1]Melira      |22:29:15 | 02-12-2026| [3/10] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/melirakinasa/status/2128254722073572853
-[1]Melira      |22:29:15 | 02-12-2026| delay 10s...
-[1]Melira      |22:29:27 | 02-12-2026| [4/10] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/melirakinasa/status/2128254908702861603
-[1]Melira      |22:29:27 | 02-12-2026| delay 10s...
-[1]Melira      |22:29:39 | 02-12-2026| [5/10] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/melirakinasa/status/2128254895250831473
-[1]Melira      |22:29:39 | 02-12-2026| delay 10s...
-[1]Melira      |22:29:51 | 02-12-2026| [6/10] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/melirakinasa/status/2128254739442899824
-[1]Melira      |22:29:51 | 02-12-2026| delay 10s...
-[1]Melira      |22:30:02 | 02-12-2026| [7/10] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/melirakinasa/status/2128254934564994562
-[1]Melira      |22:30:02 | 02-12-2026| delay 10s...
-[1]Melira      |22:30:14 | 02-12-2026| [8/10] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/melirakinasa/status/2128255071002959730
-[1]Melira      |22:30:14 | 02-12-2026| delay 10s...
-[1]Melira      |22:30:25 | 02-12-2026| [9/10] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/melirakinasa/status/2128254980458786417
-[1]Melira      |22:30:25 | 02-12-2026| delay 10s...
-[1]Melira      |22:30:37 | 02-12-2026| [10/10] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/melirakinasa/status/2128255109930901708
-[1]Melira      |22:30:37 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Melira      |22:30:38 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/melirakinasa/status/2128255187160070777
+[1]Melira      |01:48:34 | 04-12-2026| daily: OK +10 poin score=3970
+--> [1]Melira menjalankan: Auto All Tasks (8 pending)
+[1]Melira      |01:48:36 | 04-12-2026| [1/8] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/melirakinasa/status/2128667399959706165
+[1]Melira      |01:48:36 | 04-12-2026| delay 10s...
+[1]Melira      |01:48:47 | 04-12-2026| [2/8] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/melirakinasa/status/2128667191656847992
+[1]Melira      |01:48:47 | 04-12-2026| delay 10s...
+[1]Melira      |01:48:59 | 04-12-2026| [3/8] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/melirakinasa/status/2128667491061184790
+[1]Melira      |01:48:59 | 04-12-2026| delay 10s...
+[1]Melira      |01:49:11 | 04-12-2026| [4/8] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/melirakinasa/status/2128667400573783730
+[1]Melira      |01:49:11 | 04-12-2026| delay 10s...
+[1]Melira      |01:49:22 | 04-12-2026| [5/8] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/melirakinasa/status/2128667477604720571
+[1]Melira      |01:49:22 | 04-12-2026| delay 10s...
+[1]Melira      |01:49:34 | 04-12-2026| [6/8] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/melirakinasa/status/2128667664033748653
+[1]Melira      |01:49:34 | 04-12-2026| delay 10s...
+[1]Melira      |01:49:45 | 04-12-2026| [7/8] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/melirakinasa/status/2128667494168092091
+[1]Melira      |01:49:45 | 04-12-2026| delay 10s...
+[1]Melira      |01:49:56 | 04-12-2026| [8/8] ea5cf843 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/melirakinasa/status/2128667684141718317
+[1]Melira      |01:49:56 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Melira      |01:49:58 | 04-12-2026| [1/1] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128549429145993 | proof=https://x.com/melirakinasa/status/2128667668959965015
 --> [1]Melira menjalankan: Watch Anime
-[1]Melira      |22:30:38 | 02-12-2026| watch: semua video sudah completed
+[1]Melira      |01:49:58 | 04-12-2026| watch: semua video sudah completed
 --> [1]Melira menjalankan: Read Article
-[1]Melira      |22:30:39 | 02-12-2026| news: 35/35 artikel selesai dibaca
-[1]Melira      |22:30:40 | 02-12-2026| mint eligibility: {"userId":"1826663046670155776","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@meliiraa","status":"submitted","revision":"dd9bdeba-b581-4def-9d3e-aa1ed38342f1"
-[1]Melira      |22:30:40 | 02-12-2026| news: semua artikel sudah dibaca
+[1]Melira      |01:49:58 | 04-12-2026| news: 35/38 artikel selesai dibaca
+[1]Melira      |01:49:59 | 04-12-2026| mint eligibility: {"userId":"1826663046670155776","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@meliiraa","status":"submitted","revision":"dd9bdeba-b581-4def-9d3e-aa1ed38342f1"
+[1]Melira      |01:50:05 | 04-12-2026| news [1/3] oshi-claim-how-to-2026-12: OK completed=36
+[1]Melira      |01:50:13 | 04-12-2026| news [2/3] oshi-cashtag-on-x-2026-12: OK completed=37
+[1]Melira      |01:50:21 | 04-12-2026| news [3/3] oshi-cashback-swap-2026-12: OK completed=38
 --> [1]Melira menjalankan: Quiz Anime
 --> [1]Melira menjalankan: Music Missions (realtime, bisa lama!)
-[1]Melira      |22:30:41 | 02-12-2026| music: kedua misi sudah tercapai, stop
-[1]Melira      |22:30:41 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Melira      |22:30:41 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Melira      |22:30:41 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Melira      |01:50:25 | 04-12-2026| music: kedua misi sudah tercapai, stop
+[1]Melira      |01:50:25 | 04-12-2026| mission music-listens-10: sudah diklaim
+[1]Melira      |01:50:25 | 04-12-2026| mission music-minutes-30: sudah diklaim
+[1]Melira      |01:50:25 | 04-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Melira menjalankan: Claim Missions
-[1]Melira      |22:30:42 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Melira      |22:30:42 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Melira      |22:30:42 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Melira      |01:50:25 | 04-12-2026| mission music-listens-10: sudah diklaim
+[1]Melira      |01:50:25 | 04-12-2026| mission music-minutes-30: sudah diklaim
+[1]Melira      |01:50:25 | 04-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Melira menjalankan: Check Eligibility
 
 --- eligibility [1]Melira ---
-  @melirakinasa | score=3850 rank=2041
-  tasks    [##########----------] 11/21
+  @melirakinasa | score=3960 rank=1623
+  tasks    [############--------] 13/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
   quiz     [?]
   watch    [####################] 22/17
   music    [#################---] 11/13
-  artikel  [####################] 35/35
+  artikel  [####################] 38/38
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Melira menjalankan: Read Manga
-[1]Melira      |22:30:44 | 02-12-2026| manga: 0/13 chapter belum completed
+[1]Melira      |01:50:28 | 04-12-2026| manga: 0/13 chapter belum completed
 --> [1]Melira menjalankan: Get Gift
-[1]Melira      |22:30:47 | 02-12-2026| gift: 3/12 belum diterima
-[1]Melira      |22:30:48 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Melira      |22:30:50 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Melira      |22:30:53 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melira      |01:50:30 | 04-12-2026| gift: 3/12 belum diterima
+[1]Melira      |01:50:31 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melira      |01:50:33 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melira      |01:50:36 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Melira menjalankan: Setup Profile
-[1]Melira      |22:30:55 | 02-12-2026| profile: bio="https://x.com/melirakinasa" fav=oshi rewardAt=1791825814
-[1]Melira      |22:30:55 | 02-12-2026| profile: bonus sudah diklaim, skip
+[1]Melira      |01:50:38 | 04-12-2026| profile: bio="https://x.com/melirakinasa" fav=oshi rewardAt=1791825814
+[1]Melira      |01:50:38 | 04-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Melira menjalankan: Bind Wallet
-[1]Melira      |22:30:56 | 02-12-2026| wallet: sudah terikat HtP9kGCJ2e... (solana)
+[1]Melira      |01:50:39 | 04-12-2026| wallet: sudah terikat HtP9kGCJ2e... (solana)
 
 == RINGKASAN ==
-- Melira: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Melira: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 3 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
